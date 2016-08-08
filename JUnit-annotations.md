@@ -3,10 +3,6 @@
 public class MyTestClass {
     @Test
     public void myTestMethod() {
-        /**
-         * Use Assert methods to call your methods to be tested.
-         * A simple test to check whether the given list is empty or not. 
-         */
        org.junit.Assert.assertTrue( new ArrayList().isEmpty() );
     }
  }
