@@ -5,6 +5,7 @@
 
 [Reference 1](http://testng.org/doc/index.html)
 [Reference 2](http://www.tutorialspoint.com/testng/index.htm)
+[3 Ways to install TestNJ in Eclipse](http://www.techbeamers.com/install-testng-in-eclipse-ide/)
 
 TestNG is a testing framework inspired from JUnit and NUnit but introducing some new functionalities that make it more powerful and easier to use
 
