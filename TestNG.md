@@ -16,6 +16,7 @@ TestNG is an open source automated testing framework; where NG means Next Genera
 Eliminating most of the limitations of the older framework, TestNG gives the developer the ability to write more flexible and powerful tests. As it heavily borrows from Java Annotations (introduced with JDK 5.0) to define tests, it can also show you how to use this new feature of the Java language in a real production environment.
 
 **Create TestNG Sample**
-***
+1. Create Test Java Project
+2. Add reference to the TestNG (Project -> Build Path -> Configure Build Path -> Library -> Add Library (TestNG)
 
 
